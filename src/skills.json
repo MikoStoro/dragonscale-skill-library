@@ -1,0 +1,2122 @@
+{
+  "Walka Wręcz": {
+    "skills": [
+      {
+        "name": "Szarża",
+        "text": " Tego Wzmocnienia można użyć jedynie bezpośrednio po Akcji Przemieszczenia. Za każdy pokonany podczas niej metr, skuteczność wzmocnionego ataku zostaje podniesiona o 1.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          },
+          {
+            "name": "Wymagania",
+            "value": "Wymaga dowolnej broni białej."
+          }
+        ]
+      },
+      {
+        "name": "Grom",
+        "text": " Jeśli ten atak nie zostanie uniknięty (czyli trafi albo zostanie zablokowany), odbierze celowi 1 PA.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "+1 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          },
+          {
+            "name": "Wymagania",
+            "value": "Wymagana broń: Tarcza / Kij / Młot / Pięści."
+          }
+        ]
+      },
+      {
+        "name": "Zwód",
+        "text": " Podczas tego ataku możesz raz przerzucić kości, nie płacąc za to Sprytem.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "+1 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          },
+          {
+            "name": "Wymagania",
+            "value": "Wymagana Broń: Dowolna broń biała."
+          }
+        ]
+      },
+      {
+        "name": "Zapach Krwi",
+        "text": " Jeśli ten atak zada obrażenia, cel otrzyma 1 pkt. Krwawienia.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "+1 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          },
+          {
+            "name": "Wymagania",
+            "value": "Wymagana Broń: Dowolna Broń Biała."
+          }
+        ]
+      },
+      {
+        "name": "Błysk Stali",
+        "text": " Ten Atak kosztuje 0 PA. Można go wzmocnić, ale nie w sposób, który podniesie jego Koszt. Postać nie może użyć tego Wzmocnienia, jeśli wykonała w tym ruchu jakikolwiek atak. Po jego użyciu aż do końca tury nie możesz wykonywać ataków.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          },
+          {
+            "name": "Wymagania",
+            "value": "Wymagana Broń: Miecz / Sztylet / Kij / Włócznia."
+          }
+        ]
+      },
+      {
+        "name": "Okaleczenie",
+        "text": " Uderz przeciwnika w nogi. Jeśli zadasz obrażenia, cel zostaje Spowolniony.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "+1 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          },
+          {
+            "name": "Wymagania",
+            "value": "Wymagana Broń: Dowolna Broń Biała."
+          }
+        ]
+      },
+      {
+        "name": "Rozbrojenie",
+        "text": " Jeśli cel wykona blok i mimo to odniesie obrażenia od tego ataku, upuszcza swoją broń.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "+2 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          },
+          {
+            "name": "Wymagania",
+            "value": "Wymagana Broń: Topór / Miecz."
+          }
+        ]
+      },
+      {
+        "name": "Krwawy półksiężyc",
+        "text": " Ten Atak jest Atakiem Obszarowym. Ten atak trafi wszystkich wrogów znajdujących się przed tobą. Uderzenie każdego kolejnego wroga (z wyjątkiem pierwszego) podnosi koszt ataku o 1 PA. Rzucasz za atak tylko raz. Całkowite zablokowanie tego ataku przez któryś z celi przerywa serię.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          },
+          {
+            "name": "Wymagania",
+            "value": "Wymagana Broń: Miecz / Topór / Młot / Kij."
+          }
+        ]
+      },
+      {
+        "name": "Wir Ostrza",
+        "text": " Ten Atak jest Atakiem Obszarowym i trafi wszystkie cele znajdujące się w zasięgu. Rzucasz za atak tylko raz. Jeśli któryś cel całkowicie zablokuje ten atak, reszta nie zostanie trafiona.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "+3 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          },
+          {
+            "name": "Wymagania",
+            "value": "Wymagana Broń: Miecz / Topór / Młot / Kij."
+          }
+        ]
+      },
+      {
+        "name": "Zgniatacz Hełmów",
+        "text": " Ten Atak wywoła Destrukcję Pancerza. Jeśli wzmocniony zostanie atak już wywołujący Destrukcję Pancerza, wówczas jego Kości zostają podniesione o K8.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "+1 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          },
+          {
+            "name": "Wymagania",
+            "value": "Wymagana Broń: Dowolna broń biała."
+          }
+        ]
+      },
+      {
+        "name": "Berserk",
+        "text": ". Do końca tej tury użycie Nawałnicy (Wzmocnienia pozwalającego wykonać atak dwoma broniami) jest darmowe. Aż do swojego kolejnego ruchu nie możesz wykonywać bloków.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "0 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Akcja"
+          }
+        ]
+      },
+      {
+        "name": "Tarczołamacz",
+        "text": " Jeśli ten atak zostanie zablokowany (nawet częściowo), cel straci zdolność do wykonywania bloku aż do swojej następnej tury.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "+2 PA (+1 PA podczas ataku tarczą)"
+          },
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          },
+          {
+            "name": "Wymagania",
+            "value": "Wymagana Broń: Młot / Topór / Tarcza."
+          }
+        ]
+      },
+      {
+        "name": "Ostrze w Ciemności",
+        "text": " Tego Wzmocnienia można użyć tylko podczas ataku z zaskoczenia. Jego Skuteczność zostaje podwojona.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          },
+          {
+            "name": "Wymagania",
+            "value": "Wymagana Broń: Pięści / Sztylet."
+          }
+        ]
+      },
+      {
+        "name": "Bez Litości",
+        "text": " Użyj, kiedy przeciwnik próbuje opuścić Zwarcie. Powstrzymujesz go przed tym.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Reakcja"
+          },
+          {
+            "name": "Wymagania",
+            "value": "Wymagana Broń: Sztylet / Pięści."
+          }
+        ]
+      },
+      {
+        "name": "Stabilność",
+        "text": " Skupienie. Nie można cię powalić ani przemieścić wbrew twojej woli. Blok nie przerywa Skupienia.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Akcja"
+          },
+          {
+            "name": "Wymagania",
+            "value": "Wymagana Broń: Tarcza / Kij / Włócznia."
+          }
+        ]
+      },
+      {
+        "name": "Powalenie",
+        "text": " Jeśli cel otrzyma obrażenia od tego ataku, zostaje Powalony.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "+1 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          },
+          {
+            "name": "Wymagania",
+            "value": "Wymagana Broń: Kij / Topór."
+          }
+        ]
+      },
+      {
+        "name": "Śmierć z Przestworzy",
+        "text": " Użyj, kiedy atakujesz wroga spadając na niego. Podnieś swoje Kości podczas tego ataku o K8.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          },
+          {
+            "name": "Wymagania",
+            "value": "Wymagana Broń: Dowolna broń biała."
+          }
+        ]
+      },
+      {
+        "name": "Krew Bohaterów",
+        "text": " Za każde 2 wydane PZ podnieś Kości podczas tego ataku o K2. Nie możesz wydać więcej niż 1/5 swojego maksymalnego Zdrowia.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "dowolna liczba PZ"
+          },
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          },
+          {
+            "name": "Wymagania",
+            "value": "Wymagana Broń: Dowolna broń biała."
+          }
+        ]
+      },
+      {
+        "name": "Przeszycie",
+        "text": " Ten atak przebije cele na wylot, trafiając wszystkie w zasięgu ataku. Rzucasz za atak raz, a każdy cel broni się indywidualnie. Całkowite zablokowanie pchnięcia sprawi, że atak nie dosięgnie kolejnych celów.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "+1 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          },
+          {
+            "name": "Wymagania",
+            "value": "Wymagana Broń: Włócznia."
+          }
+        ]
+      },
+      {
+        "name": "Wypad",
+        "text": " Zasięg tego ataku zostaje podniesiony o 1 metr.  Wykonanie tego ataku Odsłania cię.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "+1 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          },
+          {
+            "name": "Wymagania",
+            "value": "Wymagana Broń: Miecz / Włócznia / Kij."
+          }
+        ]
+      },
+      {
+        "name": "Nieustępliwość",
+        "text": " Tego Wzmocnienia możesz użyć już po tym, jak !!!!",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          },
+          {
+            "name": "Wymagania",
+            "value": "Wymagana Broń: Dowolna broń biała."
+          }
+        ]
+      },
+      {
+        "name": "Taniec Wojny",
+        "text": " Po wykonaniu tego ataku możesz przemieścić się o maksymalnie 2 metry.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "+1 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          },
+          {
+            "name": "Wymagania",
+            "value": "Wymagana Broń: Dowolna broń biała."
+          }
+        ]
+      },
+      {
+        "name": "Fala Stali",
+        "text": " Tego Wzmocnienia można użyć jedynie bezpośrednio po Akcji Przemieszczenia. Jeśli zadasz obrażenia, to odepchnij cel o 1 metr za każde 2 metry pokonane podczas poprzedniej akcji.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          },
+          {
+            "name": "Wymagania",
+            "value": "Wymagana Broń: Tarcza."
+          }
+        ]
+      },
+      {
+        "name": "Wartownik",
+        "text": " Skupienie. Twoje Ataki Okazyjne kosztują o 1 PA mniej. Blok nie przerywa Skupienia.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Akcja"
+          },
+          {
+            "name": "Wymagania",
+            "value": "Wymagana Broń: Miecz / Włócznia / Kij."
+          }
+        ]
+      },
+      {
+        "name": "Protektor",
+        "text": " Możesz wykonywać Bloki przeciwko atakom wymierzonym w postacie znajdujące się obok ciebie. W ten sposób",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Pasywne"
+          },
+          {
+            "name": "Wymagania",
+            "value": "Wymagana Broń: Tarcza / Miecz / Kij."
+          }
+        ]
+      },
+      {
+        "name": "Szarża Obrońcy",
+        "text": "Użyj, kiedy atakowana jest postać oddalona od ciebie o maksymalnie 3 metry. Doskocz do niej i popchnij ją o 1 metr. Zajmujesz jej miejsce i stajesz się nowym celem ataku. Nie możesz go unikać. Możesz go blokować tylko jeśli posiadasz Umiejętność Specjalną Protektor. Wykonanie doskoku Odsłania cię.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 PA za każdy pokonany metr"
+          },
+          {
+            "name": "Typ",
+            "value": "Reakcja"
+          }
+        ]
+      },
+      {
+        "name": "Zwinne Dłonie",
+        "text": "Podczas walki możesz raz na turę zmienić przedmiot trzymany w dłoni (np. broń) za 0 PA. Możesz w ten sposób wyciągnąć przedmiot z ekwipunku.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Pasywne"
+          }
+        ]
+      },
+      {
+        "name": "Adrenalina",
+        "text": "Otrzymujesz 2 PA oraz efekt Wyczerpanie.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      },
+      {
+        "name": "Grom",
+        "text": "Użyj tylko, kiedy wykonujesz atak spadając na wroga. Podnieś Kości tego Ataku o K8.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          }
+        ]
+      },
+      {
+        "name": "Stalowy Wicher",
+        "text": "Podczas wykonywania Przemieszczenia (nie na jego początku/końcu) w twoim zasięgu znajdzie się przeciwnik i nie otrzymasz obrażeń od jego Ataku Okazyjnego, możesz go zaatakować. Taki Atak jest Reakcją i nie przerywa Przemieszczenia.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Pasywne"
+          }
+        ]
+      },
+      {
+        "name": "Stalowy Marsz",
+        "text": "Kiedy podczas wykonywania Przemieszczenia (nie na jego początku/końcu) otrzymasz Atak Okazyjny, możesz go Blokować. Taki Blok jest Reakcją i nie przerywa Przemieszczenia.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Reakcja"
+          }
+        ]
+      },
+      {
+        "name": "TODO",
+        "text": "Możesz wykonywać Uniki przed atakami okazyjnymi wykonywanymi, kiedy próbujesz wejść w Zwarcie z celem.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Pasywne"
+          }
+        ]
+      }
+    ]
+  },
+  "Walka Dystansowa": {
+    "skills": [
+      {
+        "name": "Biegłość",
+        "text": "Twoja Celność zostaje na stałe podniesiona o 1. Tę Umiejętność Specjalną można zdobyć dowolną liczbę razy.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Pasywne"
+          }
+        ]
+      },
+      {
+        "name": "Burza Ostrzy",
+        "text": " Trudność Ataku zostaje podniesiona o 4, a jego Koszt obniżony o 1 PA.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          },
+          {
+            "name": "Wymagania",
+            "value": "Wymagana Broń: Dowolna Broń miotana."
+          }
+        ]
+      },
+      {
+        "name": "Oko Sokoła",
+        "text": " Celuj w głowę przeciwnika. Trudność Ataku zostaje podwojona (po uwzględnieniu innych Wzmocnień). Jeśli trafisz, nie rzucaj kośćmi za obrażenia i przyjmij, że wskazały one maksymalny możliwy wynik.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          },
+          {
+            "name": "Wymagania",
+            "value": "Wymagana Broń: Dowolna Broń Dystansowa."
+          }
+        ]
+      },
+      {
+        "name": "Rozdarcie",
+        "text": " Pancerz nie chroni celu przed tym atakiem.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "+1 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          },
+          {
+            "name": "Wymagania",
+            "value": "Wymagana Broń: Dowolna Broń Dystansowa Trudność Ataku zostaje podniesiona o wartość równą pancerzowi celu."
+          }
+        ]
+      },
+      {
+        "name": "Przybicie",
+        "text": " Celuj w nogi przeciwnika. Trudność Ataku zostaje podniesiona o 4 lub 8. Jeśli cel otrzyma obrażenia, otrzymuje jeden albo dwa ładunki spowolnienia .",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          },
+          {
+            "name": "Wymagania",
+            "value": "Wymagana Broń: Dowolna Broń Dystansowa."
+          }
+        ]
+      },
+      {
+        "name": "Krwawa Strzała",
+        "text": "\nDowolnie podnieś Trudność tego ataku. Jeśli cel otrzyma obrażenia, otrzymuje 1 pkt. Krwawienia za każde 3 pkt Trudności, które dodasz do tego ataku.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          },
+          {
+            "name": "Wymagania",
+            "value": "Wymagana Broń: Dowolna Broń Dystansowa."
+          }
+        ]
+      },
+      {
+        "name": "Niemoc",
+        "text": " Celuj w dłonie przeciwnika. Dowolnie podnieś Trudność tego ataku. Jeśli cel otrzyma obrażenia, na czas najbliższej tury Kości jego ataków zostają obniżone o K2 za każde 2 pkt Trudności, które dodasz do tego ataku.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          },
+          {
+            "name": "Wymagania",
+            "value": "Wymagana Broń: Dowolna Broń Dystansowa."
+          }
+        ]
+      },
+      {
+        "name": "Głęboki Oddech",
+        "text": "Użyj, kiedy opuścisz zasięg ataku wręcz przeciwnika. W tej turze możesz wykonywać ataki dystansowe.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Reakcja"
+          }
+        ]
+      },
+      {
+        "name": "Grad Strzał",
+        "text": "Skupienie. Dopóki trwa Skupienie, co turę możesz obniżyć Koszt jednego ataku o 2 PA. Ataki dystansowe nie przerywają Skupienia.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "2 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      },
+      {
+        "name": "Niepowstrzymany Ostrzał",
+        "text": "Skupienie. Dopóki trwa Skupienie, każdy twój atak dystansowy podnosi twoją Celność o 1 (efekt ten kumuluje się, a premia jest przyznana przed atakiem). Kiedy Skupienie zostaje przerwane, tracisz całą zyskaną w ten sposób Celność. Ataki dystansowe nie przerywają Skupienia.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "2 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      },
+      {
+        "name": "Stalowa Dłoń",
+        "text": "Użyj, kiedy wykonujesz Akcję Przemieszczenia, a w zasięgu twojej ręki znajdzie się leżąca na ziemi broń. Podnosisz tę broń bez utraty PA.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Reakcja"
+          }
+        ]
+      }
+    ]
+  },
+  "Magia": {
+    "skills": [
+      {
+        "name": "Adept Żywiołów",
+        "text": "Wybierz jeden Dom Magii. Od teraz możesz pobierać i gromadzić należącą do niego moc. W jednej chwili możesz mieć zgromadzone maksymalnie 3 PM należące do tego Domu. Tę Umiejętność Specjalną można zdobyć maksymalnie 5 razy, za każdym razem zdobywając dostęp do kolejnego Domu.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Pasywne"
+          }
+        ]
+      },
+      {
+        "name": "Adept Sztuk Tajemnych",
+        "text": "Wybierz jedną Sztukę Magiczną. Od teraz możesz rzucać zaklęcia przy jej użyciu. Tę Umiejętność Specjalną można zdobyć maksymalnie 10 razy, za każdym razem zdobywając dostęp do kolejnej Sztuki Magicznej.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Pasywne"
+          }
+        ]
+      },
+      {
+        "name": "Wewnętrzna Energia",
+        "text": "Wybierz Dom Magii. Limit gromadzonych przez ciebie PM tego Domu rośnie o 1. Tę Umiejętność Specjalną można zdobyć dowolną liczbę razy i kosztuje ona 1 PD.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Pasywne"
+          }
+        ]
+      },
+      {
+        "name": "Sfera Czarów",
+        "text": "Zamiast pojedynczego Celu dla tego zaklęcia, wybierz punkt w przestrzeni (znajdujący się w zasięgu zaklęcia). Celami tego zaklęcia stają się wszystkie obiekty w promieniu 1 - 3 metrów (w zależności od liczby Pm wydanych na to Wzmocnienie: 1 metr za każde 2 wydane PM).",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "od 2 do 6 PM"
+          },
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Czaru"
+          }
+        ]
+      },
+      {
+        "name": "Fala Czarów",
+        "text": "Nie wybieraj celu. Celami tego zaklęcia staną się wszystkie obiekty znajdujące się przed tobą, w odległości 1 - 3 metrów (w zależności od liczby PA wydanych na to Wzmocnienie).",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "od 1 do 3 PM"
+          },
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Czaru"
+          }
+        ]
+      },
+      {
+        "name": "Poświęcenie",
+        "text": "Skorzystaj z własnej siły życiowej, zamiast pobierać moc z otoczenia. Za każde 2 wydane PZ, Koszt tego zaklęcia spada o 1 PM i rośnie o 1 PA.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "Dowolna liczba PZ"
+          },
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Czaru"
+          }
+        ]
+      },
+      {
+        "name": "Siła Woli",
+        "text": "To zaklęcie zdobywa cechę Skupienie. Jego efekt będzie utrzymywać się, dopóki Skupienie nie zostanie przerwane. To Wzmocnienie działa tylko na zaklęcia, których efekt utrzymuje się przez pewien czas.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 PM"
+          },
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Czaru"
+          }
+        ]
+      },
+      {
+        "name": "Ścieżka Pamięci",
+        "text": "Tę Umiejętność Specjalną można zdobyć dowolną liczbę razy. Spleć Zaklęcie. Jego Koszt nie może przekroczyć 3 PM. Możesz używać tylko Podstawowych Wzmocnień Czarów. Od teraz możesz rzucać to zaklęcie i pobierać potrzebną na nie magię, nawet, jeśli nie posiadasz wszystkich potrzebnych zdolności.  Zawsze jest to jedna akcja, łączącą pobranie mocy i samo rzucenie zaklęcia. Jej Koszt w PA wynosi 1 + 1 za każdy PM potrzebny do rzucenia zaklęcia.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Pasywne"
+          }
+        ]
+      }
+    ]
+  },
+  "Dyplomacja": {
+    "skills": [
+      {
+        "name": "Charyzma",
+        "text": "Rzucając za Dyplomację w sytuacjach, kiedy musisz wykazać się charyzmą, możesz potraktować tę umiejętność tak, jakby bazowała na Inteligencji albo na Sile (zamiast na Mądrości) – możesz wybrać.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Pasywne"
+          }
+        ]
+      },
+      {
+        "name": "Inspiracja",
+        "text": "Użyj, kiedy pobliska postać wykonuje dowolny rzut kośćmi. Podnosisz Kości tej postaci o K4 albo dajesz jej możliwość dodatkowego, darmowego przerzutu kości.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 pkt. Sprytu i 1 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Reakcja"
+          }
+        ]
+      },
+      {
+        "name": "Pacyfizm",
+        "text": "Gdy próbujesz zapobiec albo przerwać walkę rzucając za Dyplomację, zyskujesz dodatkowy, darmowy przerzut kości.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Pasywne"
+          }
+        ]
+      },
+      {
+        "name": "Serdeczność",
+        "text": "Podnieś na duchu inną postać. Wybierz jeden z jej negatywnych Statusów natury psychicznej. Obniż jego Wpływ o K2",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 pkt. Morale i 2 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Akcja"
+          }
+        ]
+      },
+      {
+        "name": "Łamacz Serc",
+        "text": "Gdy próbujesz uwieść istotę zainteresowaną przedstawicielami twojej płci (używając dowolnej Umiejętności), zyskujesz dodatkowy, darmowy przerzut kości.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Pasywne"
+          }
+        ]
+      },
+      {
+        "name": "Zmysł Kupiecki",
+        "text": "Możesz za darmo powtórzyć każdy rzut związany z targowaniem się (później możesz go jeszcze powtórzyć płacąc Sprytem).",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Pasywne"
+          }
+        ]
+      }
+    ]
+  },
+  "Oszustwo": {
+    "skills": [
+      {
+        "name": "Sprostowanie",
+        "text": "Cofnij wybraną informację, która padła właśnie z twoich ust – należy ją traktować, jakby nigdy nie została wypowiedziana.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "2 pkt. Sprytu"
+          },
+          {
+            "name": "Typ",
+            "value": "Akcja"
+          }
+        ]
+      },
+      {
+        "name": "Wężowy Język",
+        "text": "Kiedy rzucasz za Oszustwo podczas próby kłamstwa, możesz powtórzyć rzut jeden dodatkowy raz (za każdym razem płacąc Sprytem).",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Pasywne"
+          }
+        ]
+      },
+      {
+        "name": "Teatr Śmierci",
+        "text": "Użyj, kiedy otrzymujesz obrażenia. Padasz na ziemię i wykonujesz rzut za Oszustwo. Jeśli wynik jest wyższy niż dwukrotność twojego obecnego Zdrowia, okoliczne postacie uznają, że nie żyjesz.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "2 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Reakcja"
+          }
+        ]
+      },
+      {
+        "name": "Tysiąc Języków",
+        "text": "Mając trochę czasu na przysłuchanie się głosowi innej postaci, możesz później przekonująco go naśladować.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Pasywne"
+          }
+        ]
+      }
+    ]
+  },
+  "Zastraszenie": {
+    "skills": [
+      {
+        "name": "Przesłuchanie",
+        "text": "Użyj po pomyślnej próbie zastraszenia innej postaci. Zadaj jej pytanie. Musi ona udzielić odpowiedzi i nie może skłamać.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 pkt. Sprytu"
+          },
+          {
+            "name": "Typ",
+            "value": "Reakcja"
+          }
+        ]
+      },
+      {
+        "name": "Trwoga",
+        "text": "Skupienie. Wybierz pobliską postać i nawiąż z nią kontakt wzrokowy. Ofiara nie może się do ciebie zbliżyć, dopóki trwa Skupienie.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 pkt. Sprytu i 2 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Akcja"
+          }
+        ]
+      },
+      {
+        "name": "Jadowity Język",
+        "text": "W sytuacjach, gdy zastraszasz kogoś przy użyciu słów, możesz używać Zastraszenia tak, jakby zamiast do Siły było przypisane do Inteligencji (użyć jej kości).",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Pasywne"
+          }
+        ]
+      },
+      {
+        "name": "Groźba",
+        "text": "Sprytu i 3 PA. Pobliska postać otrzymuje Status „Strach” o Wpływie K2. Jeśli postać już ma taki status, możesz podnieść jego Wpływ o K2. Wówczas koszt wzrasta do 2 pkt. Sprytu.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 (2) pkt"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      }
+    ]
+  },
+  "Ukrycie": {
+    "skills": [
+      {
+        "name": "Płaszcz Nocy",
+        "text": "Gdy znajdujesz się w ciemnościach i pozostajesz w bezruchu, nie mogą cię dostrzec osoby, które aktywnie cię nie szukają.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Pasywne"
+          }
+        ]
+      },
+      {
+        "name": "Dywersja",
+        "text": "Użyj tylko, jeśli jesteś w ukryciu. Ujawniasz się w widowiskowy sposób, skupiając na sobie uwagę wszystkich istot w okolicy – będą ona patrzyć na ciebie w osłupieniu przez kolejnych kilka sekund.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Akcja"
+          }
+        ]
+      },
+      {
+        "name": "Intuicja",
+        "text": "Dowiadujesz się, czy ktoś cię obserwuje. Jeśli nie, dowiadujesz się, czy ktoś w okolicy ma szansę cię dostrzec.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 pkt. Sprytu"
+          },
+          {
+            "name": "Typ",
+            "value": "Akcja"
+          }
+        ]
+      },
+      {
+        "name": "To musiał być wiatr",
+        "text": "Użyj, jeśli przez przypadek zobaczy cię ktoś, kto nie szuka cię aktywnie. Ta osoba (lub stworzenie) uznaje, że wcale nikogo nie widziała i musiało jej się wydawać.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "2 pkt. Sprytu"
+          },
+          {
+            "name": "Typ",
+            "value": "Reakcja"
+          }
+        ]
+      },
+      {
+        "name": "Krocząc przez Cienie",
+        "text": "Kiedy rzucasz za Ukrycie, możesz powtórzyć rzut jeden dodatkowy raz (za każdym razem płacąc Sprytem).",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Pasywne"
+          }
+        ]
+      },
+      {
+        "name": "Kamuflaż",
+        "text": "Przebywając w dziczy, przy próbach ukrycia się, możesz rzucać za Naturę zamiast za Ukrycie.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Pasywne"
+          }
+        ]
+      },
+      {
+        "name": "Wśród Tłumu",
+        "text": "Przebywając w większych osiedlach ludzkich, przy próbach ukrycia się, możesz rzucać za Kulturę zamiast za Ukrycie.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Pasywne"
+          }
+        ]
+      }
+    ]
+  },
+  "Sprawność": {
+    "skills": [
+      {
+        "name": "Nieuchwytność",
+        "text": "Użyj, kiedy wykonujesz akcję Przemieszczenia. Nie powoduje ona Odsłonięcia.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "3 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Reakcja"
+          }
+        ]
+      },
+      {
+        "name": "Płynność",
+        "text": "Raz na turę możesz użyć Akcji Przemieszczenia poza swoją turą (nie możesz uczynić tego podczas trwania Akcji innej postaci).",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Pasywne"
+          }
+        ]
+      },
+      {
+        "name": "Widmo",
+        "text": "Skupienie. Dopóki trwa Skupienie, wyniki twoich rzutów za Unik zostają podniesione o dwukrotność liczby wydanych PA. Uniki nie przerywają Skupienia.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "dowolna liczba PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Akcja"
+          }
+        ]
+      },
+      {
+        "name": "Wicher",
+        "text": "Możesz za darmo powtórzyć każdy rzut związany z szybkim bieganiem (później możesz go jeszcze powtórzyć płacąc Sprytem). Raz na walkę możesz wykonać Sprint nie ulegając Wyczerpaniu.",
+        "attributes": []
+      },
+      {
+        "name": "Pajęcze Ramiona",
+        "text": "Możesz za darmo powtórzyć każdy rzut związany ze wspinaczką (później możesz go jeszcze powtórzyć płacąc Sprytem). Ponadto, każdy taki rzut ma Kości podniesione o K4.",
+        "attributes": []
+      },
+      {
+        "name": "Na Krawędzi",
+        "text": "Użyj, gdy masz skądś spaść. Cudem udaje ci się utrzymać na krawędzi albo złapać czegoś, zapobiegając upadkowi.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "2 pkt. Sprytu"
+          },
+          {
+            "name": "Typ",
+            "value": "Reakcja"
+          }
+        ]
+      }
+    ]
+  },
+  "Odporność": {
+    "skills": [
+      {
+        "name": "Berserk",
+        "text": "Morale. Skupienie. Dopóki trwa Skupienie, posiadane Rany nie osłabiają twoich rzutów kośćmi. Skupienie zostaje przerwane po kilku minutach albo kiedy odniesiesz obrażenia (w żadnym innym przypadku).",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 PA i 2 pkt"
+          },
+          {
+            "name": "Typ",
+            "value": "Akcja"
+          }
+        ]
+      },
+      {
+        "name": "Ostatni Bastion",
+        "text": "Na kilka sekund (1 rundę walki) odzyskujesz całe utracone Zdrowie i Spryt (twoje Rany wciąż działają). Kiedy działanie Ostatniego Bastionu się skończy, twoje Zdrowie i Spryt zostają obniżone do 0 punktów. Tej Umiejętności Specjalnej można użyć tylko raz na walkę.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Akcja"
+          }
+        ]
+      },
+      {
+        "name": "Żywa Góra",
+        "text": "Morale. Użyj, aby zapobiec Powaleniu albo Odepchnięciu (na dowolną odległość).",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 pkt. Sprytu albo 1 pkt"
+          },
+          {
+            "name": "Typ",
+            "value": "Reakcja"
+          }
+        ]
+      },
+      {
+        "name": "Wędrowiec",
+        "text": "Użyj, kiedy otrzymasz Status związany z wyczerpującą podróżą. Usuń go.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 pkt. Morale"
+          },
+          {
+            "name": "Typ",
+            "value": "Reakcja"
+          }
+        ]
+      },
+      {
+        "name": "Żelazne Trzewia",
+        "text": "Użyj w chwili, kiedy do twojego organizmu dostanie się trucizna. Zignoruj jej działanie.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "2 pkt. Morale i 1 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Reakcja"
+          }
+        ]
+      }
+    ]
+  },
+  "Wola": {
+    "skills": [
+      {
+        "name": "Ponad Siły",
+        "text": "Użyj, kiedy wykonujesz rzut za Potęgę albo Odporność. Za każde wydane 2 PZ podnieś swoje Kości o K2 na czas tego rzutu. Nie możesz wydać więcej niż 1/5 swojego maksymalnego Zdrowia.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "dowolna liczba PZ"
+          },
+          {
+            "name": "Typ",
+            "value": "Reakcja"
+          }
+        ]
+      },
+      {
+        "name": "Tarcza Ducha",
+        "text": "Morale. Użyj, kiedy staniesz się celem zaklęcia. Za każdy wydany punkt Morale, obniż o K4 kości, którymi będzie się rzucać za Skuteczność tego zaklęcia.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "dowolna liczba pkt"
+          },
+          {
+            "name": "Typ",
+            "value": "Reakcja"
+          }
+        ]
+      },
+      {
+        "name": "Nieustraszony",
+        "text": "Użyj, kiedy otrzymasz dowolny Status związany ze strachem. Usuń go.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 pkt. Morale"
+          },
+          {
+            "name": "Typ",
+            "value": "Reakcja"
+          }
+        ]
+      },
+      {
+        "name": "Niezłomność",
+        "text": "Użyj, kiedy ma zostać przerwane twoje Skupienie. Udaje ci się je utrzymać.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 pkt. Morale"
+          },
+          {
+            "name": "Typ",
+            "value": "Reakcja"
+          }
+        ]
+      }
+    ]
+  },
+  "Percepcja": {
+    "skills": [
+      {
+        "name": "Łowca",
+        "text": "Możesz za darmo powtórzyć każdy rzut związany z tropieniem (później możesz go jeszcze powtórzyć płacąc Sprytem). Ponadto, każdy taki rzut ma Kości wyższe o K4.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Pasywne"
+          }
+        ]
+      },
+      {
+        "name": "Obserwacja",
+        "text": "Rozglądasz się po otoczeniu i odkrywasz jakiś nieoczywisty (a istotny dla ciebie) szczegół. Jeśli w okolicy nie ma niczego takiego, dowiadujesz się o tym.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "2 pkt. Sprytu"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      },
+      {
+        "name": "Szósty Zmysł",
+        "text": "Dowiadujesz się, czy w obecnej chwili grozi ci jakieś (nawet ukryte) niebezpieczeństwo. Jeśli tak, dostajesz subtelną wskazówkę co do jego natury.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "2 pkt. Sprytu"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      },
+      {
+        "name": "Aura Serca",
+        "text": "Dowiadujesz się, czy w okolicy znajdują się żywe stworzenia. Poznajesz ich przybliżone położenie. Im większe stworzenie, tym dokładniej je wyczuwasz.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "3 pkt. Sprytu"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      },
+      {
+        "name": "Echo Ziemi",
+        "text": "Przykładasz ucho do ziemi i oceniasz wielkość, przybliżone położenie oraz kierunek ruchu poruszających się po okolicy grup ludzi i zwierząt. Większe grupy jesteś w stanie wyryć z odległości wielu kilometrów.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "2 pkt. Sprytu"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      }
+    ]
+  },
+  "Wnikliwość": {
+    "skills": [
+      {
+        "name": "Empatia",
+        "text": "Poznajesz aktualny stan emocjonalny postaci, z którą rozmawiasz.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 pkt. Sprytu"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      },
+      {
+        "name": "Światło Prawdy",
+        "text": "Dowiadujesz się, czy osoba, z którą właśnie rozmawiasz, mówi prawdę.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "2 pkt. Sprytu"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      },
+      {
+        "name": "Spojrzenie Duszy",
+        "text": "Przyglądasz się innej postaci i odkrywasz jakąś istotną informację na jej temat (musi być możliwa do odkrycia na drodze obserwacji). Jeśli postać nie kryje takiej informacji, również się o tym dowiadujesz.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "2 pkt. Sprytu"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      },
+      {
+        "name": "Złe Oko",
+        "text": "Dowiadujesz się, czy znajdująca się przed tobą postać ma wobec ciebie złe intencje.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 pkt. Sprytu"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      }
+    ]
+  },
+  "Potęga": {
+    "skills": [
+      {
+        "name": "Stalowe Muskuły",
+        "text": "Kiedy masz rzucić za Odporność podczas próby uniknięcia fizycznych obrażeń, zamiast tego możesz rzucić za Potęgę.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Pasywne"
+          }
+        ]
+      },
+      {
+        "name": "Żywy Pocisk",
+        "text": "Z impetem podsadzasz inną postać, pozwalając jej wyskoczyć na 2 metry w górę.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 pkt. Sprytu i 2 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      },
+      {
+        "name": "Krzepa",
+        "text": "Użyj, kiedy masz otrzymać negatywny Status na skutek ciężkiej fizycznej pracy. Usuń go.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 pkt. Morale"
+          },
+          {
+            "name": "Typ",
+            "value": "Reakcja"
+          }
+        ]
+      },
+      {
+        "name": "Obrońca",
+        "text": "Wszystkie przyjazne postacie w okolicy otrzymują Status „Poczucie Bezpieczeństwa” o Wpływie K2. Kolejne użycia Obrońcy podnoszą Wpływ tego Statusu o K2.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "2 pkt. Sprytu"
+          },
+          {
+            "name": "Typ",
+            "value": "Akcja"
+          }
+        ]
+      }
+    ]
+  },
+  "Precyzja": {
+    "skills": [
+      {
+        "name": "Włamywacz",
+        "text": "Możesz za darmo powtórzyć każdy rzut związany z otwieraniem zamków (później możesz go jeszcze powtórzyć płacąc Sprytem). Ponadto, każdy taki rzut ma Kości wyższe o K4.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Pasywne"
+          }
+        ]
+      },
+      {
+        "name": "Kieszonkowiec",
+        "text": "Możesz użyć tego tylko, kiedy przebywasz w zatłoczonym miejscu i tylko raz w każdym takim miejscu. Wykonaj rzut za Precyzję. Zyskujesz liczbę Smoczych Łusek równą połowie uzyskanego wyniku.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "2 pkt. Sprytu"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      },
+      {
+        "name": "Sztuka Złodziejska",
+        "text": "Możesz za darmo powtórzyć każdy rzut związany z próbą kradzieży albo dyskretnego podłożenia gdzieś przedmiotu (później możesz go jeszcze powtórzyć płacąc Sprytem).",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Pasywne"
+          }
+        ]
+      },
+      {
+        "name": "As w Rękawie",
+        "text": "Ukryj przy sobie niewielki przedmiot. Jego odnalezienie przez innych jest niemożliwe.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "2 pkt. Sprytu"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      },
+      {
+        "name": "Fałszerstwo",
+        "text": "",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "3 pkt. Sprytu"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      }
+    ]
+  },
+  "Natura": {
+    "skills": [
+      {
+        "name": "Oczy Lasu",
+        "text": "Przebywając w dziczy, możesz zastąpić dowolny rzut za Percepcję rzutem za Naturę.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Pasywne"
+          }
+        ]
+      },
+      {
+        "name": "Szept Bestii",
+        "text": "Skupienie. Możesz uspokoić znajdujące się w pobliżu zwierzę. Dopóki trwa Skupienie, nie będzie ono agresywne. Skupienie zostaje przerwane, gdy zwierzę poczuje się zagrożone.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "2 pkt. Sprytu i 2 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      },
+      {
+        "name": "Księga Przyrody",
+        "text": "Możesz za darmo powtórzyć każdy rzut związany z próbą rozpoznania gatunku albo właściwości rośliny lub zwierzęcia. (później możesz go jeszcze powtórzyć płacąc Sprytem).",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Pasywne"
+          }
+        ]
+      },
+      {
+        "name": "Zielarstwo",
+        "text": "Użyj przebywając w dziczy. Zdobywasz 1 sztukę Ziół (potrzebnych podczas używania niektórych Umiejętności Specjalnych).",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 pkt. Sprytu"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      },
+      {
+        "name": "Przetrwanie",
+        "text": "Użyj przebywając w dziczy. Odnajdujesz niewielką ilość żywność, która wystarczy jednej osobie na jeden dzień oszczędnych posiłków.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "2 pkt. Sprytu"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      },
+      {
+        "name": "Nawigacja",
+        "text": "Użyj, kiedy podczas wędrówki napotkasz przeszkodę. Znajdujesz alternatywną ścieżkę, sposób na ominięcie przeszkody albo ułatwienie sobie marszu.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "3 pkt. Sprytu"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      }
+    ]
+  },
+  "Medycyna": {
+    "skills": [
+      {
+        "name": "Uzdrowienie",
+        "text": "Ziół. Wykonaj rzut za Medycynę. Udziel wybranej postaci pomocy medycznej i przywróć jej liczbę punktów Zdrowia równą 1/3 uzyskanego wyniku. Jeśli nie znajdujesz się w walce i masz dostęp do przyborów medycznych, uzdrowienie jest dwa razy silniejsze.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "3 PA oraz 1 szt"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      },
+      {
+        "name": "Pierwsza Pomoc",
+        "text": "Sprytu. Zatamuj krwawienie wybranej postaci.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "2 PA oraz 1 pkt"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      },
+      {
+        "name": "Diagnoza",
+        "text": "Możesz za darmo powtórzyć każdy rzut związany z próbą rozpoznania dolegliwości, schorzenia albo przyczyny śmierci stworzenia (później możesz go jeszcze powtórzyć płacąc Sprytem).",
+        "attributes": []
+      },
+      {
+        "name": "Nos Aptekarza",
+        "text": "Rozpoznaj eliksir albo truciznę lub wykryj obecność środków alchemicznych w żywności.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "2 pkt. Sprytu"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      },
+      {
+        "name": "Alchemia",
+        "text": "Ziół. Użyj tylko, jeśli masz dostęp do ognia i przyborów alchemicznych. Przygotowujesz eliksir, którego Receptura jest ci znana. Wykonaj rzut za Medycynę albo Naturę. Tworzysz liczbę dawek eliksiru równą 1/6 uzyskanego wyniku. W chwili zdobycia Alchemii uczysz się receptury na jeden, wybrany specyfik.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 szt"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      },
+      {
+        "name": "Księga Receptur",
+        "text": "Tę Umiejętność Specjalną możesz zdobyć dowolną liczbę razy, a jej koszt to 2 PD. Uczysz się receptury na jeden, wybrany eliksir albo truciznę. Możesz tworzyć tę miksturę przy użyciu Alchemii.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Pasywne"
+          }
+        ]
+      }
+    ]
+  },
+  "Kultura": {
+    "skills": [
+      {
+        "name": "Oczy Miasta",
+        "text": "Przebywając w miastach i wioskach, możesz zastąpić dowolny rzut za Percepcję rzutem za Kulturę.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Pasywne"
+          }
+        ]
+      },
+      {
+        "name": "Przezorność",
+        "text": "Znajdujesz w kieszeni potrzebny ci w danej chwili przedmiot, włożony tam kiedyś przez przypadek i zapomniany. Przedmiot musi być niewielki (z łatwością mieszczący się w kieszeni) i o niewielkiej wartości.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "3 pkt. Sprytu oraz 3 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      },
+      {
+        "name": "Poliglota",
+        "text": "Tę Umiejętność Specjalną możesz zdobyć dowolną liczbę razy, a jej koszt to 2 PD. Uczysz się nowego języka na poziomie podstawowym albo podnosisz poziom znajomości znanego ci już języka.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Pasywne"
+          }
+        ]
+      },
+      {
+        "name": "Sieć Znajomości",
+        "text": "Użyj tylko, przebywając w mieście lub wiosce. Okazuje się, że znasz (osobiście lub ze słyszenia) mieszkającą w pobliżu osobę, która może pomóc ci w którymś z trapiących cię problemów.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "3 pkt. Sprytu"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      },
+      {
+        "name": "Zmysł Kupiecki",
+        "text": "Bezbłędnie oceniasz wartość wybranego towaru lub usługi.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 pkt. Sprytu"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      },
+      {
+        "name": "Mądrość Ulic",
+        "text": "Możesz za darmo powtórzyć każdy rzut związany z próbą zdobycia informacji od ludzi w mieście albo na wsi (później możesz go jeszcze powtórzyć płacąc Sprytem).",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Pasywne"
+          }
+        ]
+      },
+      {
+        "name": "Szef Kuchni",
+        "text": "Ziół. Użyj, kiedy masz dostęp do przyborów kulinarnych. Przygotowujesz wspaniały posiłek dla jednej lub więcej osób, za każdą z nich zużywając 1 szt. Ziół. Wykonaj Rzut za Kulturę. Osoby, które spożyją twój posiłek otrzymują Status „Pełny Brzuch” o Wpływie zależnym od wyniku rzutu: 6+: K2, 9+: K4, 12+: K6, 15+: K8 (przy wyniku poniżej 6 Status nie zostaje przyznany).",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "2 pkt. Sprytu i 1 (lub więcej) szt"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      }
+    ]
+  },
+  "Arkanistyka": {
+    "skills": [
+      {
+        "name": "Widmo Czarów",
+        "text": "Stwierdzasz, czy w okolicy obecnie działa lub była wykorzystywana magia (ślady pozostają, nawet, jeśli czary nie są już aktywne). Możesz określić Dom, do którego należy oraz przybliżone miejsce jej działania.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 pkt. Sprytu"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      },
+      {
+        "name": "Tajemna Analiza",
+        "text": "Użyj, jeśli wiesz, że w okolicy jest lub była używana magia albo kiedy badasz cel zaklęcia. Poznajesz szczegóły działania użytych czarów.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "2 pkt. Sprytu"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      },
+      {
+        "name": "Wezwanie",
+        "text": "Przez kilka sekund twój głos jest zdolny przeniknąć granicę między światem fizycznym a zaświatami. Wszystkie duchy i stworzenia nadprzyrodzone przebywające w pobliżu usłyszą cię i zrozumieją.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 pkt. Sprytu"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      },
+      {
+        "name": "Wejrzenie za Zasłonę",
+        "text": "Przez kilka sekund widzisz znajdujący się w twoim pobliżu fragment zaświatów: przebywające tam istoty i przepływ mocy magicznej (twój magiczny wzrok sięga na odległość kilku metrów). Nie możesz wchodzić w interakcję z tym, co zobaczysz.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "2 pkt. Morale"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      },
+      {
+        "name": "Czarodziejskie Oko",
+        "text": "Na kilka sekund intensywna moc magiczna staje się dla ciebie widoczna – wyraźnie widzisz zaklęte przedmioty, istoty i obiekty na które rzucono czary, strumienie mocy wpływające i wypływające z magów itp.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 pkt. Sprytu"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      },
+      {
+        "name": "Echo Duszy",
+        "text": "Dotknij przedmiotu. Dowiadujesz się, czy był on blisko związany z jakimś człowiekiem (np. był przez niego często używany). Możesz zidentyfikować tego człowieka, o ile go znasz. Jeśli go nie znasz, to rozpoznasz go, gdy go spotkasz.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "2 pkt. Sprytu"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      }
+    ]
+  },
+  "Technika": {
+    "skills": [
+      {
+        "name": "Jak Brzytwa",
+        "text": "Skrawków. Użyj tylko, kiedy masz wolny czas i dostęp do narzędzi. Dokonaj konserwacji wybranej broni i podnieś jej Kości o K2 na czas kolejnej walki.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 szt"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      },
+      {
+        "name": "To Się Wyklepie",
+        "text": "Skrawków. Użyj tylko, kiedy masz wolny czas i dostęp do narzędzi. Napraw uszkodzony Pancerz, przywracając mu 1 utracony punkt Obrony.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 szt"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      },
+      {
+        "name": "Tryby Umysłu",
+        "text": "Przyjrzyj się maszynie albo urządzeniu. Otrzymujesz wskazówkę dotyczącą sposobu jej działania.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 pkt. Sprytu"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      },
+      {
+        "name": "Inżynieria",
+        "text": "Możesz za darmo powtórzyć każdy rzut związany z próbą naprawienia albo zbudowania jakiegoś urządzenia (później możesz go jeszcze powtórzyć płacąc Sprytem).",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Pasywne"
+          }
+        ]
+      },
+      {
+        "name": "Inspekcja",
+        "text": "Obejrzyj wybraną konstrukcję albo maszynę i ujawnij jakąś jej słabość.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "3 pkt. Sprytu"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      },
+      {
+        "name": "Rzemiosło Łowieckie",
+        "text": "Skrawków. Użyj tylko, kiedy dysponujesz sporą ilością czasu i masz dostęp do surowców naturalnych (drewno, kości, krzemień itd.). Wytwarzasz Prymitywny Oszczep albo 5 sztuk Prymitywnych Strzał lub Bełtów.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 szt"
+          },
+          {
+            "name": "Typ",
+            "value": "Aktywne"
+          }
+        ]
+      }
+    ]
+  },
+  "Podstawowe Umiejętności Specjalne Broni": {
+    "extra_fields": {
+      "description": "Każdy z typów broni posiada własną podstawową Umiejętność Specjalną. Postać może z niej korzystać, o ile tylko korzysta danej broni – nie trzeba się jej uczyć."
+    },
+    "skills": [
+      {
+        "name": "Miecz – Taniec Ostrza",
+        "text": "Po zadaniu obrażeń mieczem postać może przemieścić się o 1 metr bez zużywania PA. To przemieszczenie nie powoduje Odsłonięcia.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Pasywne"
+          }
+        ]
+      },
+      {
+        "name": "Topór – Destrukcja",
+        "text": "Wzmocnienie Ataku Toporem. Ten atak kosztuje 1 dodatkowy PA i powoduje Destrukcję Pancerza.",
+        "attributes": []
+      },
+      {
+        "name": "Sztylet – Przeszycie",
+        "text": "Wzmocnienie Ataku Sztyletem.  Działa tylko w Zwarciu. Atak całkowicie ignoruje pancerz noszony przez wroga.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "+1 PA"
+          }
+        ]
+      },
+      {
+        "name": "Włócznia – Odparcie",
+        "text": "Skupienie. Postać może wykonać Atak Okazyjny na każdym celu, który wkroczy w zasięg jej ataku albo wykona Akcję Przemieszczenia w jego obrębie. Ataki te kosztują o 1 PA mniej. Wykonywanie Ataków i Ataków Okazyjnych nie przerywa Skupienia.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Akcja"
+          }
+        ]
+      },
+      {
+        "name": "Tarcza – Ściana Stali",
+        "text": "Skupienie. Każdy PA wydany na Blok daje postaci 2 dodatkowe punkty Obrony. Wykonanie Bloku nie przerywa Skupienia.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Akcja"
+          }
+        ]
+      },
+      {
+        "name": "Kusza – Obserwacja",
+        "text": "Skupienie. Postać wybiera punkt w swoim polu widzenia (np. osłonę, korytarz, drzewo). Jeśli w okolicy tego punktu stanie się widoczny wróg (który wcześniej widoczny nie był), postać może wykonać przeciwko niemu Atak Okazyjny, płacąc 1 PA mniej. Po takim ataku postać może wykonać Przeładowanie w ramach Reakcji. Atak Okazyjny i Przeładowanie nie przerywają Skupienia.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "1 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Akcja"
+          }
+        ]
+      },
+      {
+        "name": "Łuk – Deszcz Strzał Wzmocnienie Ataku Łukiem. Ten atak kosztuje o 2 PA więcej i zużywa 3 strzały. Wybierz za cel ataku obszar o średnicy 2 metrów. Każda postać, która wejdzie na ten obszar, zostanie trafiona, zaś ta, która zaczyna w nim swój ruch, musi natychmiast go opuścić, inaczej też zostanie trafiona. Skuteczność ataku określa się tylko raz, dla wszystkich potencjalnych celów.",
+        "text": "",
+        "attributes": []
+      },
+      {
+        "name": "Kij - Tkacz Snów",
+        "text": "Wzmocnienie Ataku Kijem. Tego Wzmocnienia można użyć tylko podczas ataku z zaskoczenia. Jeśli cel odniesie jakiekolwiek Rany, straci przytomność.",
+        "attributes": []
+      }
+    ]
+  },
+  "Podstawowe Umiejętności Specjalne Walki Wręcz": {
+    "extra_fields": {
+      "description": "Każda postać może korzystać z następujących Umiejętności Specjalnych. Nie trzeba się ich uczyć."
+    },
+    "skills": [
+      {
+        "name": "Potęga",
+        "text": "Kość Ataku zostaje podniesiona o K4 za każdy wydany PA.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "dowolna liczba PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          }
+        ]
+      },
+      {
+        "name": "Nawałnica",
+        "text": "Ten Atak wymaga użycia dwóch broni. Rzuć kością tej broni, która jest wyższa. Do Skuteczności ataku dodaj modyfikator Atrybutu obu broni.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "+1 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          }
+        ]
+      },
+      {
+        "name": "Przełamanie",
+        "text": "Ten Atak wymaga użycia dwóch broni. Określając Skuteczność tego, należy wykonać rzut za obie bronie i wybrać wyższy z uzyskanych wyników.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "+1 PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          }
+        ]
+      },
+      {
+        "name": "Destrukcja",
+        "text": "Ten atak wywołuje Destrukcję Pancerza, ale nie może zadać obrażeń celowi (nie może on stracić PZ).",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          }
+        ]
+      },
+      {
+        "name": "Natarcie",
+        "text": "Jeśli ten atak miałby zadać celowi Obrażenia, to zamiast tego Odpycha go o 1 metr +1 za każde 5 pkt. Obrażeń, które ten atak miałby zadać.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          }
+        ]
+      },
+      {
+        "name": "Litość",
+        "text": "Dowolnie obniż Kości tego ataku.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          }
+        ]
+      }
+    ]
+  },
+  "Podstawowe Umiejętności Specjalne Walki Dystansowej": {
+    "extra_fields": {
+      "description": "Każda postać może korzystać z następujących Umiejętności Specjalnych. Nie trzeba się ich uczyć."
+    },
+    "skills": [
+      {
+        "name": "Skupienie",
+        "text": "Kość Celności zostaje podniesiona o K4 za każdy wydany PA.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "dowolna liczba PA"
+          },
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          }
+        ]
+      },
+      {
+        "name": "Potęga",
+        "text": "Kość Ataku zostaje podniesiona o K2 za każdy dodatkowy punkt Trudności.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "Trudność Ataku zostaje dowolnie podniesiona"
+          },
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Ataku"
+          }
+        ]
+      }
+    ]
+  },
+  "Podstawowe Wzmocnienia Czarów": {
+    "extra_fields": {
+      "description": "Poniższych Umiejętności Specjalnych nie trzeba się uczyć – są one dostępne dla wszystkich użytkowników magii."
+    },
+    "skills": [
+      {
+        "name": "Moc",
+        "text": "Kości tego zaklęcia zostają podniesione o K4.",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "+1 PM"
+          },
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Czaru"
+          }
+        ]
+      },
+      {
+        "name": "Zasięg",
+        "text": "Zasięg zaklęcia wzrasta o 7 metrów (a więc dla większości Sztuk Magicznych wyniesie 10 m).",
+        "attributes": [
+          {
+            "name": "Koszt",
+            "value": "+1 PM"
+          },
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Czaru"
+          }
+        ]
+      },
+      {
+        "name": "Sztuczka",
+        "text": "Koszt tego zaklęcia zostaje obniżony o 2 PM, a jego Skuteczność zawsze wynosi 1.",
+        "attributes": [
+          {
+            "name": "Typ",
+            "value": "Wzmocnienie Czaru"
+          }
+        ]
+      }
+    ]
+  }
+}

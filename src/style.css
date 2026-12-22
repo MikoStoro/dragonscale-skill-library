@@ -1,0 +1,940 @@
+@import url('https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Cinzel:wght@500;600;700&display=swap');
+
+:root {
+  --ink: #38282c;
+  --ink-soft: #704b50;
+  --paper: #faf4ed;
+  --stone: #ead9d5;
+  --line: #b99594;
+  --gold: #c9b57a;
+  --wine: #803c48;
+  --wine-dark: #642d37;
+  font-family: "Alegreya", Georgia, serif;
+  color: var(--ink);
+  background: #f2e8c5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.searchBar {
+  display: grid;
+  gap: 6px;
+  max-width: 480px;
+  margin-bottom: 24px;
+}
+
+.searchBar label {
+  font-weight: 600;
+}
+
+.searchBarError {
+  margin: 0;
+  color: #a33224;
+  font-size: 0.875rem;
+}
+
+.searchBarControls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.searchBarControls input {
+  flex: 1 1 110px;
+  min-width: 0;
+  padding: 8px;
+  border: 1px solid #9aab9d;
+  border-radius: 4px;
+  font: inherit;
+}
+
+.searchBarControls select {
+  max-width: 100%;
+  padding: 8px;
+  border: 1px solid #9aab9d;
+  border-radius: 4px;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+}
+
+.searchBarControls button {
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 4px;
+  background: #b94e36;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.searchBarControls button:focus-visible,
+.searchBarControls select:focus-visible,
+.searchBarControls input:focus-visible {
+  outline: 2px solid #202c24;
+  outline-offset: 2px;
+}
+
+.skillPanelActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skillPanelToggleAll {
+  padding: 8px 12px;
+  border: 1px solid #9aab9d;
+  border-radius: 4px;
+  background: #fff;
+  color: #202c24;
+  font: inherit;
+  cursor: pointer;
+}
+
+.skillPanelToggleAll:focus-visible {
+  outline: 2px solid #202c24;
+  outline-offset: 2px;
+}
+
+.skillPanelToggleAll:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.skillCollectionHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.skillCollectionToggle {
+  flex: 0 0 2rem;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: #202c24;
+  font: inherit;
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+
+.skillCollectionToggle:hover {
+  background: #e8eee4;
+}
+
+.skillCollectionToggle:focus-visible {
+  outline: 2px solid #202c24;
+  outline-offset: 2px;
+}
+
+.skillRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.skillRow .skillCard {
+  flex: 1;
+  min-width: 0;
+}
+
+.skillHeading {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.skillName {
+  margin: 0;
+}
+
+.skillCardWithAdd .skillProperties,
+.skillCardWithAdd .skillDescription {
+  margin-left: 2.5rem;
+}
+
+.skillProperties {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 6px 0 0;
+  padding-top: 6px;
+}
+
+.skillProperties:empty {
+  display: none;
+}
+
+.skillProperties span {
+  max-width: 100%;
+  padding: 4px 8px;
+  border: 1px solid #9aab9d;
+  border-radius: 4px;
+  overflow-wrap: anywhere;
+}
+
+.skillDescription {
+  font-weight: 250;
+}
+
+.skillAddButton,
+.skillRemoveButton {
+  flex: 0 0 2rem;
+  width: 2rem;
+  height: 2rem;
+  border: 0;
+  border-radius: 4px;
+  background: #b94e36;
+  color: #fff;
+  font: inherit;
+  font-size: 1.25rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.skillAddButton:focus-visible,
+.skillRemoveButton:focus-visible {
+  outline: 2px solid #202c24;
+  outline-offset: 2px;
+}
+
+.collectionTabList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  border-bottom: 1px solid #9aab9d;
+}
+
+.collectionTabList button {
+  max-width: 100%;
+  padding: 8px 12px;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  background: transparent;
+  color: #587261;
+  font: inherit;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+.collectionTabList button[aria-selected="true"] {
+  border-bottom-color: #b94e36;
+  color: #202c24;
+  font-weight: 700;
+}
+
+.collectionTabList button:focus-visible {
+  outline: 2px solid #202c24;
+  outline-offset: -2px;
+}
+
+.collectionMenu {
+  position: fixed;
+  z-index: 10;
+  width: min(240px, calc(100vw - 16px));
+  max-height: calc(100vh - 16px);
+  overflow: auto;
+  padding: 12px;
+  border: 1px solid #c8d1c7;
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: 0 8px 24px #202c2433;
+}
+
+.collectionMenuTitle {
+  margin: 0 0 8px;
+  font-weight: 700;
+}
+
+.collectionMenuList {
+  display: grid;
+  gap: 2px;
+  max-height: 180px;
+  overflow-y: auto;
+}
+
+.collectionMenuEmpty {
+  margin: 4px 0;
+  color: var(--ink-soft);
+  font-size: 0.875rem;
+}
+
+.collectionMenuList button {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 8px;
+  min-width: 0;
+  padding: 8px;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+.collectionMenuCount {
+  color: #587261;
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+
+.collectionMenuList button:hover,
+.collectionMenuList button:focus-visible {
+  background: #e8eee4;
+}
+
+.collectionMenu form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
+  gap: 5px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #e1e6df;
+}
+
+.collectionMenu label {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.collectionMenuInputRow {
+  display: flex;
+  width: 100%;
+  min-width: 0;
+  gap: 5px;
+}
+
+.collectionMenu input {
+  flex: 1 1 80%;
+  width: 80%;
+  min-width: 0;
+  padding: 7px;
+  border: 1px solid #9aab9d;
+  border-radius: 4px;
+  font: inherit;
+}
+
+.collectionMenuInputRow button {
+  flex: 0 0 calc(20% - 5px);
+  width: calc(20% - 5px);
+  min-width: 0;
+  border: 0;
+  border-radius: 4px;
+  background: #b94e36;
+  color: #fff;
+  font: inherit;
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+
+.collectionMenuInputRow button:focus-visible {
+  outline: 2px solid #202c24;
+  outline-offset: 2px;
+}
+
+.collectionMenuError {
+  margin: 0;
+  color: #a33224;
+  font-size: 0.875rem;
+}
+
+.customSkillCreateButton,
+.skillCreationSecondary,
+.skillCreationRemove {
+  padding: 8px 12px;
+  border: 1px solid var(--wine-dark);
+  border-radius: 3px;
+  background: var(--wine);
+  color: #fffdf6;
+  font: inherit;
+  cursor: pointer;
+}
+
+.skillCreationSecondary {
+  background: transparent;
+  color: var(--wine-dark);
+}
+
+.skillCreationDialog {
+  width: min(520px, calc(100% - 32px));
+  max-height: calc(100% - 32px);
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.skillCreationDialog::backdrop {
+  background: #251b1dcc;
+}
+
+.skillCreationForm {
+  display: grid;
+  gap: 8px;
+}
+
+.skillCreationForm h2 {
+  margin: 0 0 8px;
+}
+
+.skillCreationForm label,
+.skillCreationAttributes legend {
+  font-weight: 700;
+}
+
+.skillCreationForm input,
+.skillCreationForm textarea,
+.skillCreationForm select {
+  width: 100%;
+  min-width: 0;
+  padding: 8px;
+  border: 1px solid #ad8989;
+  border-radius: 2px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+}
+
+.skillCreationAttributes {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+  margin: 8px 0 0;
+  padding: 12px;
+  border: 1px solid var(--line);
+}
+
+.skillCreationAttribute {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+  gap: 6px;
+}
+
+.skillCreationRemove {
+  padding: 4px 10px;
+  font-size: 1.25rem;
+}
+
+.skillCreationAttributes > button {
+  justify-self: start;
+}
+
+.skillCreationActions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.skillCreationError {
+  margin: 0;
+  color: #a33224;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.mainNavigation {
+  border-bottom: 1px solid #c8d1c7;
+  background: #fff;
+}
+
+.mainNavigationTabs {
+  display: flex;
+  gap: 8px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.mainNavigationTabs button {
+  padding: 16px 12px 13px;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  background: transparent;
+  color: #587261;
+  font: inherit;
+  cursor: pointer;
+}
+
+.mainNavigationTabs button[aria-selected="true"] {
+  border-bottom-color: #b94e36;
+  color: #202c24;
+  font-weight: 700;
+}
+
+.mainNavigationTabs button:focus-visible {
+  outline: 2px solid #202c24;
+  outline-offset: -2px;
+}
+
+.mainContent {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.hello-page {
+  position: relative;
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  overflow: hidden;
+  background-image:
+    radial-gradient(#202c2412 0.7px, transparent 0.7px),
+    linear-gradient(135deg, #f8f6ef 0%, #e8eee4 100%);
+  background-size: 7px 7px, auto;
+}
+
+.hello-content {
+  padding: 48px 24px;
+  animation: arrive 700ms ease-out both;
+}
+
+.eyebrow,
+.page-index {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.eyebrow {
+  margin: 0 0 20px 6px;
+  color: #587261;
+}
+
+h1 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(4.5rem, 16vw, 11rem);
+  font-weight: 400;
+  line-height: 0.82;
+}
+
+h1 span {
+  color: #b94e36;
+  font-style: italic;
+}
+
+.caption {
+  margin: 30px 0 0 7px;
+  color: #587261;
+  font-size: 0.95rem;
+}
+
+.page-index {
+  position: absolute;
+  right: 28px;
+  bottom: 26px;
+  color: #587261;
+}
+
+@keyframes arrive {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  background-color: #f2e8c5;
+  background-image:
+    repeating-linear-gradient(0deg, #907b4808 0, #907b4808 1px, transparent 1px, transparent 5px),
+    repeating-linear-gradient(93deg, #c9b57a0d 0, #c9b57a0d 1px, transparent 1px, transparent 9px),
+    linear-gradient(135deg, #faf3dd, #efe1b9);
+  background-attachment: fixed;
+  line-height: 1.45;
+}
+
+.mainNavigation {
+  background: #602e38;
+  border-bottom: 4px double var(--gold);
+  box-shadow: 0 3px 12px #49232a24;
+}
+
+.mainNavigationTabs {
+  align-items: stretch;
+  gap: 4px;
+}
+
+.mainNavigationTabs::before {
+  content: "✦";
+  align-self: center;
+  margin-right: 20px;
+  color: var(--gold);
+  font-size: 1.4rem;
+}
+
+.mainNavigationTabs button {
+  padding: 18px 20px 15px;
+  color: #f1dfd9;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.mainNavigationTabs button:hover {
+  color: #fff;
+  background: #ffffff0d;
+}
+
+.mainNavigationTabs button[aria-selected="true"] {
+  border-bottom-color: var(--gold);
+  color: #fffdf3;
+}
+
+.mainNavigationTabs button:focus-visible {
+  outline-color: #f2e3b2;
+}
+
+.mainContent {
+  max-width: 1000px;
+  padding: 36px 32px 72px;
+}
+
+.searchBar {
+  max-width: 620px;
+  gap: 8px;
+  margin-bottom: 28px;
+}
+
+.searchBar label,
+.collectionMenu label {
+  color: var(--ink-soft);
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.searchBar label {
+  font-size: 0.95rem;
+}
+
+.searchBarControls input,
+.searchBarControls select,
+.collectionMenu input {
+  min-height: 42px;
+  padding: 9px 12px;
+  border: 1px solid #ad8989;
+  border-radius: 2px;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 1rem;
+}
+
+.searchBarControls button,
+.collectionMenuInputRow button,
+.skillAddButton,
+.skillRemoveButton {
+  border: 1px solid var(--wine-dark);
+  border-radius: 3px;
+  background: var(--wine);
+  color: #fffdf6;
+}
+
+.searchBarControls button {
+  padding: 9px 20px;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.searchBarControls button:hover,
+.collectionMenuInputRow button:hover,
+.skillAddButton:hover,
+.skillRemoveButton:hover {
+  background: var(--wine-dark);
+}
+
+.skillPanelToggleAll {
+  padding: 7px 12px;
+  border: 1px solid #a87d7f;
+  border-radius: 2px;
+  background: transparent;
+  color: #743942;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.skillPanelToggleAll:not(:disabled):hover {
+  background: #ead5d1;
+}
+
+.skillCollectionHeader {
+  gap: 12px;
+  margin-top: 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.skillCollectionHeader h2 {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  padding: 12px 0;
+  color: #71323e;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.skillCollectionToggle {
+  border: 1px solid #ba9796;
+  border-radius: 2px;
+  color: #793b45;
+}
+
+.skillCollectionToggle:hover {
+  background: #ecd8d3;
+}
+
+.skillRow {
+  padding: 4px 0 10px;
+  border-bottom: 1px solid #d2b7ae;
+}
+
+.skillHeading {
+  margin-top: 12px;
+}
+
+.skillName {
+  color: #71323e;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 1rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.skillProperties span {
+  border-color: #c7a8a2;
+  border-radius: 3px;
+  background: #faf1eb;
+  color: #6b3b40;
+  font-size: 0.9rem;
+}
+
+.skillDescription {
+  margin-top: 9px;
+  margin-bottom: 8px;
+  color: #4a3032;
+  font-size: 1.05rem;
+  line-height: 1.55;
+}
+
+.collectionTabList {
+  gap: 6px;
+  border-bottom: 1px solid #b78f8e;
+}
+
+.collectionTabList button {
+  color: #795157;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 0.8rem;
+}
+
+.collectionTabList button[aria-selected="true"] {
+  border-bottom-color: var(--wine);
+  color: #632d38;
+}
+
+.collectionTabItem {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.collectionTabItem [role="tab"] {
+  min-width: 0;
+}
+
+.collectionTabList .collectionTabRemove {
+  flex: 0 0 28px;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  border-radius: 3px;
+  color: var(--wine);
+  font-size: 1.15rem;
+  line-height: 1;
+}
+
+.collectionTabList .collectionTabRemove:hover {
+  background: #ead5d1;
+}
+
+.collectionDeleteDialog {
+  width: min(420px, calc(100vw - 32px));
+  padding: 24px;
+  border: 1px solid #b18b88;
+  border-radius: 3px;
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 0 10px 24px #4b293038, inset 0 0 0 3px #ead9d5;
+}
+
+.skillCollectionDescription {
+  margin: 8px 0 12px;
+  font-size: 1.15rem;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.collectionDeleteDialog::backdrop {
+  background: #28151ba6;
+}
+
+.collectionDeleteDialog h2 {
+  margin: 0;
+  color: var(--wine-dark);
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 1.1rem;
+}
+
+.collectionDeleteDialog p {
+  overflow-wrap: anywhere;
+}
+
+.collectionDeleteActions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.collectionDeleteActions button {
+  padding: 8px 12px;
+  border: 1px solid #a87d7f;
+  border-radius: 3px;
+  background: transparent;
+  color: var(--wine-dark);
+  font: inherit;
+  cursor: pointer;
+}
+
+.collectionDeleteActions .collectionDeleteConfirm {
+  border-color: var(--wine-dark);
+  background: var(--wine);
+  color: #fffdf6;
+}
+
+.collectionDeleteActions button:focus-visible {
+  outline: 2px solid var(--wine-dark);
+  outline-offset: 2px;
+}
+
+.collectionMenu {
+  width: min(280px, calc(100vw - 16px));
+  padding: 15px;
+  border: 1px solid #b18b88;
+  border-radius: 3px;
+  background: var(--paper);
+  box-shadow: 0 10px 24px #4b293038, inset 0 0 0 3px #ead9d5;
+}
+
+.collectionMenuTitle {
+  padding-bottom: 9px;
+  border-bottom: 1px solid #ccb0a9;
+  color: #71323e;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 0.85rem;
+}
+
+.collectionMenuList button {
+  border-radius: 2px;
+}
+
+.collectionMenuCount {
+  color: #795157;
+}
+
+.collectionMenuStatus {
+  grid-column: 1 / -1;
+  font-size: 0.75rem;
+}
+
+.collectionMenuList button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.collectionMenuList button:hover,
+.collectionMenuList button:focus-visible {
+  background: #efded8;
+}
+
+.collectionMenuList button:disabled:hover {
+  background: transparent;
+}
+
+.collectionMenu form {
+  border-top-color: #d2b7ae;
+}
+
+.searchBarControls button:focus-visible,
+.searchBarControls select:focus-visible,
+.searchBarControls input:focus-visible,
+.skillPanelToggleAll:focus-visible,
+.skillCollectionToggle:focus-visible,
+.skillAddButton:focus-visible,
+.skillRemoveButton:focus-visible,
+.collectionMenuInputRow button:focus-visible,
+.collectionTabList button:focus-visible {
+  outline-color: var(--wine-dark);
+}
+
+@media (max-width: 480px) {
+  .mainNavigationTabs {
+    padding: 0 16px;
+  }
+
+  .mainNavigationTabs::before {
+    margin-right: 8px;
+  }
+
+  .mainNavigationTabs button {
+    padding-right: 12px;
+    padding-left: 12px;
+  }
+
+  .mainContent {
+    padding: 24px 16px 48px;
+  }
+}
