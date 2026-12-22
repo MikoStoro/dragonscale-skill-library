@@ -61,6 +61,14 @@ export default function App() {
       }
       return matchesText(skill.name);
     };
+
+    if(activeSearch.mode==='category'){
+      return Object.fromEntries(
+        Object.entries(exampleSkillCollection).filter( ([name, ]) =>
+          activeSearch.pattern.test(String(name ?? '')))
+      );
+    }
+
     return Object.fromEntries(
       Object.entries(exampleSkillCollection)
         .map(([name, collection]) => [
@@ -78,7 +86,11 @@ export default function App() {
     const matchingNames = Object.keys(results);
     setFilteredSkills(results);
     setHasActiveSearch(Boolean(nextSearch.pattern));
-    setExpandedNames((current) => new Set([...current, ...matchingNames]));
+    if(nextSearch.expand){
+      setExpandedNames((current) => new Set([...current, ...matchingNames]));
+    }else{
+      setExpandedNames(new Set());
+    }
   };
 
   const selectView = (view) => {

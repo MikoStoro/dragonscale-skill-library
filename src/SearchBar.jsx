@@ -6,6 +6,7 @@ export default function SearchBar({ resetVersion, onSearch }) {
 	const [invalidQuery, setInvalidQuery] = useState(null);
 	const error = invalidQuery !== null && invalidQuery === query;
 
+	const dontExpandModes = [ 'category' ];
 	useEffect(() => {
 		setQuery('');
 		setInvalidQuery(null);
@@ -21,7 +22,8 @@ export default function SearchBar({ resetVersion, onSearch }) {
 			return;
 		}
 		setInvalidQuery(null);
-		onSearch({ query, mode, pattern });
+		const expand = dontExpandModes.includes(mode) ? false : true;
+		onSearch({ query, mode, pattern, expand });
 	};
 
 	return (
@@ -38,8 +40,9 @@ export default function SearchBar({ resetVersion, onSearch }) {
 				/>
 				<select aria-label="Tryb wyszukiwania" value={mode} onChange={(event) => setMode(event.target.value)}>
 					<option value="name">Nazwa</option>
-					<option value="description">Opis</option>
+					<option value="category">Kategoria</option>
 					<option value="attributes">Właściwości</option>
+					<option value="description">Opis</option>
 				</select>
 				<button type="submit">Szukaj</button>
 			</div>
